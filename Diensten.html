@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diensten</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- ✅ Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="font-[arial] bg-white">
+    <!-- ✅ NAVBAR -->
+    <nav class="fixed top-0 w-full bg-white shadow-md z-50">
+        <div class="flex justify-between items-center px-6 md:px-12 py-3">
+
+            <!-- Logo -->
+            <div class="flex items-center">
+                <img src="assets/images/fronxsolutions_logo-removebg-preview.png" alt="Logo" class="h-12 w-auto">
+            </div>
+
+            <!-- Hamburger (mobile) -->
+            <div class="md:hidden text-blue-600 text-3xl cursor-pointer" id="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <!-- Nav Links -->
+            <div id="menu" class="hidden md:flex flex-col md:flex-row items-center gap-6 md:gap-10 absolute md:static top-[64px] left-0 w-full md:w-auto bg-white md:bg-transparent shadow md:shadow-none py-4 md:py-0 text-center md:text-left">
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium relative after:content-[''] after:block after:h-[2px] after:bg-blue-600 after:w-0 hover:after:w-full after:transition-all after:duration-300">Home</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium relative after:content-[''] after:block after:h-[2px] after:bg-blue-600 after:w-0 hover:after:w-full after:transition-all after:duration-300">Overons</a>
+
+                <!-- Dropdown -->
+                <div class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Diensten</a>
+
+                    <!-- Dropdown Content -->
+                    <div class="hidden group-hover:flex absolute left-1/2 -translate-x-1/2 top-full mt-3 bg-white shadow-lg rounded-lg p-6 w-[900px] justify-around z-50">
+
+                        <!-- Column 1 -->
+                        <div class="flex flex-col gap-3">
+                            <h3 class="font-bold text-black text-lg">DESIGN</h3>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-github text-[#1c6094] text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Website UI Design</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-instagram text-[#1e659b] text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Mobile App Design</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-figma text-[#2068a0] text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Wireframing & Marketing</a></div>
+                            <div class="flex items-center gap-2 mb-8"><i class="fa-brands fa-square-twitter text-[#0f5991] text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">UI & UX System</a></div>
+
+                            <h3 class="font-bold text-black text-lg">SOLUTIONS ?</h3>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-square-pen text-black text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Website & Development</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-square-share-nodes text-black text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Graphic Designing</a></div>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="flex flex-col gap-3">
+                            <h3 class="font-bold text-black text-lg">DEVELOPMENT</h3>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-x-twitter text-orange-500 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">WordPress & Laravel</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-vimeo text-orange-500 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Flutter Apps</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-whatsapp text-orange-500 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Laravel PHP & Development</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-facebook text-orange-500 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">CRM & ERS Systems</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-youtube text-orange-500 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">IOS App Ontwikkeling</a></div>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="flex flex-col gap-3">
+                            <h3 class="font-bold text-black text-lg">MARKETING</h3>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-linkedin text-green-600 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">SEO & Company Manager</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-pinterest text-green-600 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Google Ads</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-web-awesome text-green-600 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Social Media</a></div>
+                            <div class="flex items-center gap-2"><i class="fa-brands fa-square-viadeo text-green-600 text-2xl"></i><a href="#" class="text-gray-600 hover:text-blue-600">Email Marketing</a></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Blog</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Portfolio</a>
+            </div>
+
+            <!-- Language Switch + Buttons -->
+            <div class="hidden md:flex items-center gap-6">
+                <!-- Switch -->
+                <div class="flex items-center gap-2 mr-10 font-bold text-gray-700">
+                    <span>NL</span>
+                    <label class="relative inline-block w-12 h-6">
+            <input type="checkbox" class="opacity-0 w-0 h-0 peer" />
+            <span
+              class="absolute top-0 left-0 right-0 bottom-0 bg-gray-300 rounded-full transition peer-checked:bg-blue-500"></span>
+            <span
+              class="absolute left-1 top-1 bg-white h-4 w-4 rounded-full transition peer-checked:translate-x-6"></span>
+          </label>
+                    <span>FR</span>
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex gap-3">
+                    <button class="bg-blue-600 text-white font-bold px-5 py-2 rounded-full hover:bg-white hover:text-blue-600 border border-blue-600 transition">RFI
+            / RFP verzenden</button>
+                    <button class="bg-blue-600 text-white font-bold px-5 py-2 rounded-full hover:bg-white hover:text-blue-600 border border-blue-600 transition">Contact</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative">
+        <!-- Background Image -->
+        <div class="bg-cover bg-no-repeat h-[530px]" style="background-image: url('assets/images/eyes.jpg')">
+            <div class="container mx-auto h-full flex flex-col justify-center px-4">
+
+                <!-- Heading -->
+                <div class="mt-[200px] text-white text-center sm:text-left">
+                    <h1 class="text-[60px] sm:text-[60px] leading-[3.1rem] font-semibold">
+                        IT-consultancy versterken
+                    </h1>
+                    <h1 class="text-[60px] sm:text-[60px] leading-[3.1rem] font-semibold mt-5">
+                        Met <span class="text-white border-b-4 border-orange-400">Experts</span>
+                    </h1>
+                </div>
+
+                <!-- Buttons -->
+                <div class="mt-16 flex flex-col sm:flex-row gap-4 justify-center sm:justify-start border border-gray-400 rounded-full px-6 py-3 inline-flex items-center gap-2 hover:bg-gray-100 transition size-fit">
+                    <a href="http://127.0.0.1:5500/Home.html">
+                        <span class="text-orange-500 font-semibold">Home</span>
+                        <i class="fa-solid fa-angles-right text-orange-500 text-xs"></i>
+                    </a>
+                    <a href="#">
+            Over Ons
+          </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- WhatsApp Icon -->
+        <div class="fixed bottom-4 right-4">
+            <a href="#" class="text-green-500 text-6xl">
+                <i class="fa-brands fa-whatsapp fa-beat-fade"></i>
+            </a>
+        </div>
+    </section>
+
+    <section id="section-3" class="relative bg-white text-black bg-cover bg-center py-20 px-5 md:px-10">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-[35px] font-bold leading-tight">Top Aangepaste Softwareontwikkelingsdiensten
+            </h2>
+            <p class="text-[17px] mt-2">Uw visie omzetten in realiteit met Fronxsolutions premium op maat gemaakte softwareoplossingen.
+            </p>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:space-x-8 items-start">
+
+            <!-- LEFT SIDE (Cards) -->
+            <div id="build" class="flex flex-wrap justify-center gap-5 md:w-1/2">
+                <div class="card-5 active border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1 bg-[#ff4500] scale-105"
+                    data-service="web">
+                    <i class="fa-solid fa-code fa-2x"></i>
+                    <h6 class="mt-2">Website</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="app">
+                    <i class="fa-solid fa-mobile fa-2x"></i>
+                    <h6 class="mt-2">App</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="uiux">
+                    <i class="fa-solid fa-palette fa-2x"></i>
+                    <h6 class="mt-2">UI/UX</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="ecommerce">
+                    <i class="fa-solid fa-cart-shopping fa-2x"></i>
+                    <h6 class="mt-2">E-commerce</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="marketing">
+                    <i class="fa-solid fa-bullhorn fa-2x"></i>
+                    <h6 class="mt-2">Marketing</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="software">
+                    <i class="fa-solid fa-gears fa-2x"></i>
+                    <h6 class="mt-2">Software</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="ai">
+                    <i class="fa-solid fa-robot fa-2x"></i>
+                    <h6 class="mt-2">AI</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="support">
+                    <i class="fa-solid fa-screwdriver-wrench fa-2x"></i>
+                    <h6 class="mt-2">Support</h6>
+                </div>
+                <div class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center text-black cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1" data-service="seo">
+                    <i class="fa-solid fa-search fa-2x"></i>
+                    <h6 class="mt-2">SEO</h6>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE (Content) -->
+            <div class="md:w-1/2 mt-10 md:mt-0 transition-all duration-700 opacity-100 translate-x-0" id="content">
+                <h3 id="title" class="text-2xl font-bold text-black mb-3">Websiteontwikkeling</h3>
+                <p id="desc" class="text-[17px] leading-8 text-gray-700">
+                    Boost uw bedrijf met op maat gemaakte weboplossingen, schaalbaar en gebruiksvriendelijk. Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis porro et perspiciatis fugiat eligendi alias recusandae labore quia esse quasi! Repellendus iusto
+                    est voluptatem similique beatae.
+                </p>
+
+                <div id="logos" class="flex flex-wrap gap-5 mt-6">
+                    <div class="icon flex flex-col items-center w-20"><img src="assets/images/React.png" class="w-8 h-8">
+                        <h6 class="mt-2">React</h6>
+                    </div>
+                    <div class="icon flex flex-col items-center w-20"><img src="assets/images/bootstrap.png" class="w-8 h-8">
+                        <h6 class="mt-2">Bootstrap</h6>
+                    </div>
+                    <div class="icon flex flex-col items-center w-20"><img src="assets/images/WordPress.png" class="w-8 h-8">
+                        <h6 class="mt-2">WordPress</h6>
+                    </div>
+                    <div class="icon flex flex-col items-center w-20"><img src="assets/images/shopify.png" class="w-8 h-8">
+                        <h6 class="mt-2">Shopify</h6>
+                    </div>
+                    <div class="icon flex flex-col items-center w-20"><img src="assets/images/python.png" class="w-8 h-8">
+                        <h6 class="mt-2">Python</h6>
+                    </div>
+                </div>
+
+                <button class="btn-read bg-[#ff4500] hover:bg-[#ff6a00] text-white px-6 py-2 mt-6 rounded-full font-medium transition-all">Meer
+          lezen</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto bg-gray-100 rounded-2xl shadow-lg p-8 md:p-12 overflow-hidden">
+            <div x-data="{ slide: 0, total: 2 }" class="relative">
+
+                <!-- Slides -->
+                <template x-if="slide === 0">
+          <div class="flex flex-col md:flex-row items-center justify-between">
+            <!-- Text Box -->
+            <div class="md:w-2/3 text-gray-800 md:pr-10">
+              <h3 class="text-2xl font-bold mb-4">Succesverhalen van Onze Klanten</h3>
+              <p class="text-justify leading-relaxed mb-6">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis itaque nobis aut similique magni excepturi
+                magnam, aliquid nemo, praesentium debitis distinctio exercitationem at, porro iste numquam veniam dolor
+                dolorem esse nam dolorum aliquam! Similique reiciendis eos nesciunt earum? Nobis aliquam dolore, at nisi
+                nemo atque iusto non expedita dolorem ut!
+              </p>
+              <p class="font-semibold text-lg">saadychohan</p>
+            </div>
+
+            <!-- Image Box -->
+            <div class="md:w-1/3 mt-8 md:mt-0 flex justify-center">
+              <img src="assets/images/istockphoto-700822166-1024x1024.jpg" alt="Slide 1"
+                class="w-80 h-72 object-cover rounded-xl shadow-md" />
+            </div>
+          </div>
+        </template>
+
+                <template x-if="slide === 1">
+          <div class="flex flex-col md:flex-row items-center justify-between">
+            <!-- Text Box -->
+            <div class="md:w-2/3 text-gray-800 md:pr-10">
+              <h3 class="text-2xl font-bold mb-4">Succesverhalen van Onze Klanten</h3>
+              <p class="text-justify leading-relaxed mb-6">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis itaque nobis aut similique magni excepturi
+                magnam, aliquid nemo, praesentium debitis distinctio exercitationem at, porro iste numquam veniam dolor
+                dolorem esse nam dolorum aliquam! Similique reiciendis eos nesciunt earum? Nobis aliquam dolore, at nisi
+                nemo atque iusto non expedita dolorem ut!
+              </p>
+              <p class="font-semibold text-lg">Muhammad Ali</p>
+            </div>
+
+            <!-- Image Box -->
+            <div class="md:w-1/3 mt-8 md:mt-0 flex justify-center">
+              <img src="assets/images/testimonial_1.png" alt="Slide 2" class="w-80 h-72 object-cover rounded-xl shadow-md" />
+            </div>
+          </div>
+        </template>
+
+                <!-- Navigation Buttons -->
+                <div class="absolute bottom-4 right-6 flex gap-4">
+                    <button @click="slide = (slide - 1 + total) % total" class="text-gray-500 hover:text-indigo-500 text-3xl">
+            <i class="fa-solid fa-circle-chevron-left"></i>
+          </button>
+                    <button @click="slide = (slide + 1) % total" class="text-gray-500 hover:text-indigo-500 text-3xl">
+            <i class="fa-solid fa-circle-chevron-right"></i>
+          </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="bg-cover bg-center rounded-xl my-10 py-10 md:py-7" style="background-image: url('assets/images/bg.png');">
+        <div class="max-w-6xl mx-auto flex justify-between md:flex-row items-center text-white">
+
+            <!-- Left Content -->
+            <div class="md:w-full space-y-5">
+                <h1 class="text-3xl md:text-3xl font-extrabold leading-tight">
+                    Transformeer Uw Bedrijf Vandaag<br /> Spreek Met Onze Experts!
+                </h1>
+                <p class="text-md md:text-md leading-relaxed text-gray-200">
+                    Klaar om uw bedrijf naar een hoger niveau te tillen met cutting-edge IT-oplossingen? Ons team staat klaar om u te helpen transformeren.
+                </p>
+
+                <div class="flex items-center bg-white text-gray-900 rounded-full px-4 py-2 w-full md:w-[430px] shadow-lg">
+                    <span class="pl-3 text-gray-500 flex-1">E-mail Address</span>
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg rounded-full px-5 py-2 flex items-center gap-2">
+            Abonneren
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </button>
+                </div>
+            </div>
+
+            <!-- Right Image -->
+            <div class="md:w-[500px]">
+                <img src="assets/images/Screenshot 2025-10-24 155056.png" alt="Experts" class="w-[300px] md:w-[480px] h-[300px]" />
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="py-20 bg-[url(images/bg.png)] bg-cover">
+        <div class="max-w-6xl mx-auto flex flex-wrap gap-10 px-5 justify-between">
+
+            <!-- LEFT SIDE -->
+            <div class="flex-1 min-w-[300px]">
+                <h1 class="text-white text-3xl md:text-5xl font-bold mb-4 mt-4">Laten we het project samen lanceren!</h1>
+                <p class="text-gray-400 leading-relaxed mb-8">
+                    Om de e-commercemarkt te domineren, heeft u ambitie en groeikansen nodig. Wij helpen onze klanten om echte bedrijfsresultaten te behalen.
+                </p>
+
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 bg-white/5 border border-white/10 rounded-lg p-4 hover:border-orange-600/60 hover:-translate-y-1 transition">
+                        <div class="text-orange-500 text-2xl"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <small class="text-orange-400 uppercase tracking-wide text-xs font-medium">E-mail:</small>
+                            <span class="block text-white font-semibold text-sm mt-1">info@fronxsolutions.be</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4 bg-white/5 border border-white/10 rounded-lg p-4 hover:border-orange-600/60 hover:-translate-y-1 transition">
+                        <div class="text-orange-500 text-2xl"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <small class="text-orange-400 uppercase tracking-wide text-xs font-medium">Telephone:</small>
+                            <span class="block text-white font-semibold text-sm mt-1">+32477277312</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4 bg-white/5 border border-white/10 rounded-lg p-4 hover:border-orange-600/60 hover:-translate-y-1 transition">
+                        <div class="text-orange-500 text-2xl"><i class="fa-solid fa-location-arrow"></i></div>
+                        <div>
+                            <small class="text-orange-400 uppercase tracking-wide text-xs font-medium">Address:</small>
+                            <span class="block text-white font-semibold text-sm mt-1">Rue d'Alost 7/11 1000, Brussels</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="flex-1 min-w-[300px] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-10 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition h-auto md:h-[550px]">
+                <form class="flex flex-wrap gap-4">
+                    <div class="flex gap-4">
+                        <input type="text" placeholder="Voornaam" required class="w-full w-[239px] p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+                        <input type="text" placeholder="Achternaam" required class="w-full w-[239px]  p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+                    </div>
+                    <div class="flex gap-4">
+                        <input type="email" placeholder="E-mail" required class="w-full w-[239px] p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+                        <input type="tel" placeholder="Mobiel Nummer" required class="w-full w-[239px] p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+                    </div>
+                    <input type="text" placeholder="Huidige Website?" class="w-full p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+                    <select class="w-full p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition">
+            <option>Ik zou graag</option>
+            <option>Een nieuw project starten</option>
+            <option>Mijn website verbeteren</option>
+            <option>Marketingadvies krijgen</option>
+          </select>
+                    <textarea placeholder="Uw Bericht" class="w-full h-32 p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition resize-none"></textarea>
+                    <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-purple-800 text-white font-semibold py-3 rounded-lg hover:scale-105 hover:shadow-xl transition-all tracking-wider uppercase mt-4">Indienen</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <section id="section-10" class="bg-white">
+
+        <!-- Logo Slider -->
+        <div class="overflow-hidden mt-32">
+            <div class="flex animate-scroll gap-16" id="track">
+                <img src="assets/images/foot1.webp" class="h-10" alt="Google">
+                <img src="assets/images/foot10.webp" class="h-10" alt="Microsoft">
+                <img src="assets/images/foot11.webp" class="h-10" alt="Apple">
+                <img src="assets/images/foot13.webp" class="h-10" alt="Amazon">
+                <img src="assets/images/foot12.webp" class="h-10" alt="Facebook">
+                <img src="assets/images/foot2.webp" class="h-10" alt="Tesla">
+                <img src="assets/images/foot3.webp" class="h-10" alt="Netflix">
+                <img src="assets/images/foot4.webp" class="h-10" alt="YouTube">
+                <img src="assets/images/foot5.webp" class="h-10" alt="Intel">
+                <img src="assets/images/foot6.webp" class="h-10" alt="Adobe">
+                <img src="assets/images/foot7.webp" class="h-10" alt="Spotify">
+                <img src="assets/images/foot9.webp" class="h-10" alt="Samsung">
+            </div>
+        </div>
+
+        <!-- CTA Card -->
+        <div class="max-w-5xl mx-auto bg-white flex flex-col sm:flex-row justify-between items-center text-center p-8 rounded-xl shadow-xl mt-20 gap-6 relative top-14">
+            <h2 class="text-2xl sm:text-3xl font-bold">Klaar om uw project tot leven te brengen?</h2>
+            <a href="#" class="bg-gradient-to-r from-blue-500 to-cyan-400 text-white px-6 py-3 rounded-full font-semibold hover:from-cyan-400 hover:to-blue-500 transition">Contactgegevens</a>
+        </div>
+        <div class="p-20 bg-black">
+
+        </div>
+        <!-- Marquee -->
+        <div class="overflow-hidden whitespace-nowrap bg-black text-white border-t border-b border-white/10 py-5">
+            <div class="inline-block animate-marquee space-x-16">
+                <span>Webontwikkeling</span>
+                <span>App-ontwikkeling</span>
+                <span>UI/UX Ontwerp</span>
+                <span>Onderhoud</span>
+                <span>Digitale Marketing</span>
+                <span>SEO & Consultancy</span>
+                <span>E-commerce Oplossingen</span>
+                <span>Oracles Force</span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-black text-white px-8 py-16">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+                <div class="space-y-3">
+                    <img src="assets/images/logo.png" class="h-10" alt="Logo">
+                    <p class="text-[13px] w-full w-[200px] text-gray-300">Bedrijfssucces stimuleren door innovatieve technologie | Fronx Solutions</p>
+                    <div class="flex space-x-4 text-orange-500 text-2xl mt-2">
+                        <i class="fa-brands fa-square-facebook"></i>
+                        <i class="fa-brands fa-square-twitter"></i>
+                        <i class="fa-brands fa-square-instagram"></i>
+                        <i class="fa-brands fa-square-linkedin"></i>
+                        <i class="fa-brands fa-square-whatsapp"></i>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-bold mb-3 text-lg">Menu</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-400">Home</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Over Ons</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Diensten</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Blog</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Portfolio</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold mb-3 text-lg">Diensten</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-400">Webontwikkeling</a></li>
+                        <li><a href="#" class="hover:text-blue-400">App-ontwikkeling</a></li>
+                        <li><a href="#" class="hover:text-blue-400">UI/UX Ontwerp</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Digitale Marketing</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Onderhoud</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold mb-3 text-lg">Contact</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-400">info@fronx.be</a></li>
+                        <li><a href="#" class="hover:text-blue-400">+32 123 456 789</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Brussel, België</a></li>
+                    </ul>
+                    <div class="flex space-x-3 mt-3 text-xl">
+                        <a href="#">🌐</a>
+                        <a href="#">📘</a>
+                        <a href="#">📸</a>
+                        <a href="#">💼</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-10 text-sm border-t border-white/10">
+                <p class="text-md">© 2025 Alle rechten voorbehouden Fronxsolutions</p>
+            </div>
+        </footer>
+    </section>
+
+    <!-- SECTION-3 -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const cards = document.querySelectorAll(".card-5");
+            const title = document.getElementById("title");
+            const desc = document.getElementById("desc");
+            const logos = document.getElementById("logos");
+            const content = document.getElementById("content");
+
+            const data = {
+                web: {
+                    title: "Websiteontwikkeling",
+                    desc: "Bouw krachtige, moderne websites met responsieve designs en snelle prestaties. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                },
+                app: {
+                    title: "App-ontwikkeling",
+                    desc: "Ontwikkel mobiele apps met hoge prestaties en intuïtieve gebruikerservaringen.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                },
+                uiux: {
+                    title: "UI/UX Ontwerp",
+                    desc: "Creëer verbluffende ontwerpen die gebruiksvriendelijkheid en esthetiek combineren.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+
+                    ]
+                },
+                ecommerce: {
+                    title: "E-commerce Oplossingen",
+                    desc: "Ontwikkel online winkels die conversies stimuleren en eenvoudig te beheren zijn.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                },
+                marketing: {
+                    title: "Digitale Marketing",
+                    desc: "Bereik uw doelgroep met datagestuurde strategieën en online campagnes.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                },
+                software: {
+                    title: "Softwareontwikkeling",
+                    desc: "Ontwerp op maat gemaakte software-oplossingen voor bedrijven en startups.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                },
+                ai: {
+                    title: "AI & Chatbot Oplossingen",
+                    desc: "Slimme AI-chatbots en automatisering voor klantenondersteuning en processen.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                },
+                support: {
+                    title: "Onderhoud & Ondersteuning",
+                    desc: "Continue onderhoud, updates en technische ondersteuning voor uw platform.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                },
+                seo: {
+                    title: "Zoekmachine Optimalisatie (SEO)",
+                    desc: "Verbeter uw online zichtbaarheid met krachtige SEO strategieën.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto eius delectus itaque fugit fugiat quos? Cupiditate excepturi eius minus, labore modi officiis rem nemo, doloribus explicabo ratione porro ipsum corrupti. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque sunt officiis excepturi accusamus aspernatur maxime voluptas fugit, commodi ullam porro.",
+                    logos: [{
+                            src: "images/React.png",
+                            name: "React"
+                        }, {
+                            src: "images/N.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/tailwind css.jpg",
+                            name: "React"
+                        }, {
+                            src: "images/My SQL.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/leaf.png",
+                            name: "React"
+                        }, {
+                            src: "images/shopify.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/j.s.png",
+                            name: "React"
+                        }, {
+                            src: "images/python.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/javascript-logo.png",
+                            name: "React"
+                        }, {
+                            src: "images/T.Script.png",
+                            name: "Bootstrap"
+                        },
+
+                        {
+                            src: "images/bootstrap.png",
+                            name: "Bootstrap"
+                        }, {
+                            src: "images/WordPress.png",
+                            name: "WordPress"
+                        }
+                    ]
+                }
+            };
+
+            cards.forEach(card => {
+                card.addEventListener("click", () => {
+                    cards.forEach(c => c.classList.remove("active"));
+                    card.classList.add("active");
+
+                    const key = card.getAttribute("data-service");
+                    const item = data[key];
+
+                    if (!item) return;
+
+                    content.classList.remove("show");
+                    setTimeout(() => {
+                        title.textContent = item.title;
+                        desc.textContent = item.desc;
+                        logos.innerHTML = item.logos.map(l => `
+              <div class="icon"><img src="${l.src}" alt="${l.name}"><h6>${l.name}</h6></div>
+            `).join("");
+                        content.classList.add("show");
+                    }, 400);
+                });
+            });
+        });
+    </script>
+
+    <!-- ✅ SCRIPT: MOBILE TOGGLE -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+    <!-- Alpine.js -->
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+</body>
+
+</html>

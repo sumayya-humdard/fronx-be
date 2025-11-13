@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/js/script.js">
+  <!-- ✅ Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="font-[arial] bg-white">
+  <!-- ✅ NAVBAR -->
+  <nav class="fixed top-0 w-full bg-white shadow-md z-50">
+    <div class="flex justify-between items-center px-6 md:px-12 py-3">
+
+      <!-- Logo -->
+      <div class="flex items-center">
+        <img src="assets/images/fronxsolutions_logo-removebg-preview.png" alt="Logo" class="h-12 w-auto">
+      </div>
+
+      <!-- Hamburger (mobile) -->
+      <div class="md:hidden text-blue-600 text-3xl cursor-pointer" id="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <!-- Nav Links -->
+      <div id="menu"
+        class="hidden md:flex flex-col md:flex-row items-center gap-6 md:gap-10 absolute md:static top-[64px] left-0 w-full md:w-auto bg-white md:bg-transparent shadow md:shadow-none py-4 md:py-0 text-center md:text-left">
+        <a href="#"
+          class="text-gray-700 hover:text-blue-600 font-medium relative after:content-[''] after:block after:h-[2px] after:bg-blue-600 after:w-0 hover:after:w-full after:transition-all after:duration-300">Home</a>
+        <a href="#"
+          class="text-gray-700 hover:text-blue-600 font-medium relative after:content-[''] after:block after:h-[2px] after:bg-blue-600 after:w-0 hover:after:w-full after:transition-all after:duration-300">Overons</a>
+
+        <!-- Dropdown -->
+        <div class="relative group">
+          <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Diensten</a>
+
+          <!-- Dropdown Content -->
+          <div
+            class="hidden group-hover:flex absolute left-1/2 -translate-x-1/2 top-full mt-3 bg-white shadow-lg rounded-lg p-6 w-[900px] justify-around z-50">
+
+            <!-- Column 1 -->
+            <div class="flex flex-col gap-3">
+              <h3 class="font-bold text-black text-lg">DESIGN</h3>
+              <div class="flex items-center gap-2"><i class="fa-brands fa-square-github text-[#1c6094] text-2xl"></i><a
+                  href="#" class="text-gray-600 hover:text-blue-600">Website UI Design</a></div>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-instagram text-[#1e659b] text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">Mobile App Design</a></div>
+              <div class="flex items-center gap-2"><i class="fa-brands fa-square-figma text-[#2068a0] text-2xl"></i><a
+                  href="#" class="text-gray-600 hover:text-blue-600">Wireframing & Marketing</a></div>
+              <div class="flex items-center gap-2 mb-8"><i
+                  class="fa-brands fa-square-twitter text-[#0f5991] text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">UI & UX System</a></div>
+
+              <h3 class="font-bold text-black text-lg">SOLUTIONS ?</h3>
+              <div class="flex items-center gap-2"><i class="fa-solid fa-square-pen text-black text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">Website & Development</a></div>
+              <div class="flex items-center gap-2"><i class="fa-solid fa-square-share-nodes text-black text-2xl"></i><a
+                  href="#" class="text-gray-600 hover:text-blue-600">Graphic Designing</a></div>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="flex flex-col gap-3">
+              <h3 class="font-bold text-black text-lg">DEVELOPMENT</h3>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-x-twitter text-orange-500 text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">WordPress & Laravel</a></div>
+              <div class="flex items-center gap-2"><i class="fa-brands fa-square-vimeo text-orange-500 text-2xl"></i><a
+                  href="#" class="text-gray-600 hover:text-blue-600">Flutter Apps</a></div>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-whatsapp text-orange-500 text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">Laravel PHP & Development</a></div>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-facebook text-orange-500 text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">CRM & ERS Systems</a></div>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-youtube text-orange-500 text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">IOS App Ontwikkeling</a></div>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="flex flex-col gap-3">
+              <h3 class="font-bold text-black text-lg">MARKETING</h3>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-linkedin text-green-600 text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">SEO & Company Manager</a></div>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-pinterest text-green-600 text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">Google Ads</a></div>
+              <div class="flex items-center gap-2"><i
+                  class="fa-brands fa-square-web-awesome text-green-600 text-2xl"></i><a href="#"
+                  class="text-gray-600 hover:text-blue-600">Social Media</a></div>
+              <div class="flex items-center gap-2"><i class="fa-brands fa-square-viadeo text-green-600 text-2xl"></i><a
+                  href="#" class="text-gray-600 hover:text-blue-600">Email Marketing</a></div>
+            </div>
+
+          </div>
+        </div>
+
+        <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Blog</a>
+        <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Portfolio</a>
+      </div>
+
+      <!-- Language Switch + Buttons -->
+      <div class="hidden md:flex items-center gap-6">
+        <!-- Switch -->
+        <div class="flex items-center gap-2 mr-10 font-bold text-gray-700">
+          <span>NL</span>
+          <label class="relative inline-block w-12 h-6">
+            <input type="checkbox" class="opacity-0 w-0 h-0 peer" />
+            <span
+              class="absolute top-0 left-0 right-0 bottom-0 bg-gray-300 rounded-full transition peer-checked:bg-blue-500"></span>
+            <span
+              class="absolute left-1 top-1 bg-white h-4 w-4 rounded-full transition peer-checked:translate-x-6"></span>
+          </label>
+          <span>FR</span>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex gap-3">
+          <button
+            class="bg-blue-600 text-white font-bold px-5 py-2 rounded-full hover:bg-white hover:text-blue-600 border border-blue-600 transition">RFI
+            / RFP verzenden</button>
+          <button
+            class="bg-blue-600 text-white font-bold px-5 py-2 rounded-full hover:bg-white hover:text-blue-600 border border-blue-600 transition">Contact</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ HERO SECTION -->
+  <section id="hero-section" class="relative bg-cover bg-center text-white min-h-[630px] flex items-center"
+    style="background-image: url('assets/images/coding.jpg');">
+
+    <div class="container mx-auto px-6 md:px-12 lg:px-20">
+      <div class="text-left md:text-left">
+
+        <!-- CATEGORY BUTTONS -->
+        <div class="flex flex-wrap justify-center md:justify-start gap-3 mt-8">
+          <button
+            class="bg-white text-black font-semibold px-6 md:py-1 rounded-full border-2 border-white hover:bg-transparent hover:text-white transition duration-300">
+            Webontwikkeling
+          </button>
+          <button
+            class="bg-white text-black font-semibold px-6 md:py-1 rounded-full border-2 border-white hover:bg-transparent hover:text-white transition duration-300">
+            App-ontwikkeling
+          </button>
+          <button
+            class="bg-white text-black font-semibold px-5 md:py-1 rounded-full border-2 border-white hover:bg-transparent hover:text-white transition duration-300">
+            SEO & Consultancy
+          </button>
+        </div>
+
+        <!-- HEADING -->
+        <div class="mt-10 text-center md:text-left">
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            <span class="border-b-4 border-orange-500">Webontwikkelin</span>g in Brussel - Uw Nr. 1
+          </h1>
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight mt-7">Marketingbureau in België</h1>
+        </div>
+
+        <!-- CTA BUTTONS -->
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-4 mt-10">
+          <button class="bg-blue-600 hover:bg-white hover:text-blue-600 transition px-8 py-3 rounded-full font-bold">
+            BOEK EEN GRATIS CONSULT
+          </button>
+          <button
+            class="border border-gray-300 text-white hover:bg-white hover:text-blue-600 transition px-8 py-3 rounded-full font-semibold">
+            Ontdek wat we hebben bereikt
+          </button>
+        </div>
+
+        <!-- FOOTNOTE -->
+        <p class="italic text-gray-200 mt-6 text-center md:text-left">
+          *Laten we iets geweldigs samen bouwen.
+        </p>
+      </div>
+    </div>
+
+    <!-- ✅ WHATSAPP ICON -->
+    <div class="fixed bottom-4 right-4">
+      <a href="#" class="text-green-500 text-6xl">
+        <i class="fa-brands fa-whatsapp fa-beat-fade"></i>
+      </a>
+    </div>
+  </section>
+
+  <section id="section-2" class="w-[95%] mx-auto my-36 bg-[#e2dddd42] rounded-xl p-6 md:p-10">
+    <div class="flex flex-wrap items-center md:flex-nowrap md:space-x-10">
+
+      <!-- Left Content -->
+      <div class="w-full md:w-3/5 px-4 md:px-10 py-6">
+        <h1 id="wat" class="font-bold text-[40px] md:text-[50px] text-gray-900 mb-6">Wat krijgt u?</h1>
+
+        <p class="text-[16px] leading-relaxed text-gray-700 mb-10 text-justify">
+          Bij Fronx Solutions maken we het simpel. Al meer dan vier jaar helpen we bedrijven in België en heel
+          Europa om op te vallen met op maat gemaakte, snelle, mooie en effectieve digitale oplossingen.
+          Of u nu een nieuw project lanceert of uw huidige setup upgradet, ons team staat klaar om uw visie
+          tot
+          leven te brengen, stap voor stap. Onze klanten komen uit verschillende sectoren, maar de meesten
+          runnen
+          e-commercebedrijven, servicegerichte bedrijven of willen hun online aanwezigheid verbeteren. Of het
+          nu
+          gaat om het creëren van een gebruiksvriendelijke website, het ontwikkelen van een aangepaste app of
+          het
+          vergroten van de zichtbaarheid via slimme SEO, onze klanten vertrouwen ons om effectieve digitale
+          oplossingen te leveren die echt helpen groeien. Merken waarmee we hebben gewerkt zijn onder meer
+          Lemikap,
+          Glamour Cosmetics en TDSBelgium, die ons allemaal hebben toevertrouwd met de realisatie van hun
+          digitale visie.
+        </p>
+
+        <!-- Cards -->
+        <div class="flex flex-wrap gap-8">
+          <div
+            class="card-3 w-[175px] h-[120px] bg-gray-100 rounded-lg border border-gray-300 flex flex-col items-center justify-center text-center transition-all duration-300 hover:bg-gray-900 hover:text-white hover:-translate-y-1">
+            <h1 class="text-3xl font-bold">420+</h1>
+            <p class="text-[17px] mt-1">Websiteontwikkeling</p>
+          </div>
+
+          <div
+            class="card-3 w-[175px] h-[120px] bg-gray-100 rounded-lg border border-gray-300 flex flex-col items-center justify-center text-center transition-all duration-300 hover:bg-gray-900 hover:text-white hover:-translate-y-1">
+            <h1 class="text-3xl font-bold">350+</h1>
+            <p class="text-[17px] mt-1">Klanten bediend</p>
+          </div>
+
+          <div
+            class="card-3 w-[175px] h-[120px] bg-gray-100 rounded-lg border border-gray-300 flex flex-col items-center justify-center text-center transition-all duration-300 hover:bg-gray-900 hover:text-white hover:-translate-y-1">
+            <h1 class="text-3xl font-bold">7+</h1>
+            <p class="text-[17px] mt-1">Jaren ervaring</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="w-full md:w-2/5 flex justify-center md:justify-end mt-10 md:mt-0">
+        <img src="assets/images/OBJECTS.png" alt="Illustration" class="max-w-[90%] md:max-w-full mb-0 md:mb-36">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="section-3" class="relative bg-[url('assets/images/bg.png')] bg-cover bg-center py-20 px-5 md:px-10 text-white">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-[35px] font-bold leading-tight">
+        Top Aangepaste Softwareontwikkelingsdiensten
+      </h2>
+      <p class="text-[17px] mt-2">Uw visie omzetten in realiteit met Fronxsolutions premium op maat gemaakte
+        softwareoplossingen.</p>
+    </div>
+
+    <div class="flex flex-col md:flex-row md:space-x-8 items-start">
+
+      <!-- <-- LEFT SIDE (Cards) -->
+      <div id="build" class="flex flex-wrap justify-center gap-5 md:w-1/2">
+        <!-- 9 Cards -->
+        <div
+          class="card-5 active border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 bg-[#ff4500] scale-105"
+          data-service="web">
+          <i class="fa-solid fa-code fa-2x"></i>
+          <h6 class="mt-2">Website</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500] hover:-translate-y-1"
+          data-service="app">
+          <i class="fa-solid fa-mobile fa-2x"></i>
+          <h6 class="mt-2">App</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500]"
+          data-service="uiux">
+          <i class="fa-solid fa-palette fa-2x"></i>
+          <h6 class="mt-2">UI/UX</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500]"
+          data-service="ecommerce">
+          <i class="fa-solid fa-cart-shopping fa-2x"></i>
+          <h6 class="mt-2">E-commerce</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500]"
+          data-service="marketing">
+          <i class="fa-solid fa-bullhorn fa-2x"></i>
+          <h6 class="mt-2">Marketing</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500]"
+          data-service="software">
+          <i class="fa-solid fa-gears fa-2x"></i>
+          <h6 class="mt-2">Software</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500]"
+          data-service="ai">
+          <i class="fa-solid fa-robot fa-2x"></i>
+          <h6 class="mt-2">AI</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500]"
+          data-service="support">
+          <i class="fa-solid fa-screwdriver-wrench fa-2x"></i>
+          <h6 class="mt-2">Support</h6>
+        </div>
+        <div
+          class="card-5 border-2 border-[#ff4500] rounded-xl w-[150px] h-[150px] flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:bg-[#ff4500]"
+          data-service="seo">
+          <i class="fa-solid fa-search fa-2x"></i>
+          <h6 class="mt-2">SEO</h6>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE (Content) -->
+      <div id="content" class="md:w-1/2 mt-10 md:mt-7 transition-all duration-700 opacity-100 translate-x-0">
+        <h3 id="title" class="text-2xl font-bold mb-3">Websiteontwikkeling</h3>
+        <p id="desc" class="text-[17px] leading-8 text-gray-300">
+          Boost uw bedrijf met op maat gemaakte weboplossingen, schaalbaar en gebruiksvriendelijk. Lorem ipsum dolor sit
+          amet consectetur adipisicing elit. Consequuntur, aperiam maxime quod, repellendus eos odit soluta
+          necessitatibus tenetur illo eligendi nesciunt porro, vero labore ex quia atque voluptas hic aspernatur.
+        </p>
+
+        <div id="logos" class="flex flex-wrap gap-5 mt-6">
+          <div class="flex flex-col items-center w-20"><img src="assets/images/React.png" class="w-8 h-8">
+            <h6 class="mt-2">React</h6>
+          </div>
+          <div class="flex flex-col items-center w-20"><img src="assets/images/bootstrap.png" class="w-8 h-8">
+            <h6 class="mt-2">Bootstrap</h6>
+          </div>
+          <div class="flex flex-col items-center w-20"><img src="assets/images/WordPress.png" class="w-8 h-8">
+            <h6 class="mt-2">WordPress</h6>
+          </div>
+        </div>
+
+        <button
+          class="bg-[#ff4500] hover:bg-[#ff6a00] text-white px-6 py-2 mt-6 rounded-full font-medium transition-all">Meer
+          lezen</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION-4 -->
+  <section class="flex flex-col lg:flex-row max-w-[1300px] mx-auto my-16 gap-10 px-5">
+    <!-- Sidebar -->
+    <div class="flex-1">
+      <h2 class="text-3xl font-bold mb-6 text-black">
+        ONZE <span class="text-blue-600">Portfolio</span>
+      </h2>
+      <div class="flex flex-col space-y-3">
+        <button class="category-btn focus w-full text-left px-6 py-3 rounded-full text-[16px] font-medium text-black"
+          data-category="website">Websiteontwikkeling</button>
+        <button class="category-btn w-full text-left px-6 py-3 rounded-full text-[16px] font-medium text-black"
+          data-category="app">Mobiele App-ontwikkeling</button>
+        <button class="category-btn w-full text-left px-6 py-3 rounded-full text-[16px] font-medium text-black"
+          data-category="wordpress">WordPress Ontwikkeling</button>
+        <button class="category-btn w-full text-left px-6 py-3 rounded-full text-[16px] font-medium text-black"
+          data-category="uiux">UI/UX Ontwerp</button>
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div id="portfolioCards"
+      class="flex-[3] grid grid-cols-1 md:grid-cols-2 gap-6 transition-opacity duration-500 opacity-100"></div>
+  </section>
+
+  <section id="section-5" class="bg-[url('assets/images/bg.png')] bg-cover bg-center py-15">
+    <div class="max-w-full mx-auto text-center px-9">
+      <h2 class="text-2xl lg:text-4xl font-bold text-white mb-3 pt-24">Onze strategische aanpak voor het succes
+        van uw projecten</h2>
+      <p class="text-white text-lg lg:text-md max-w-3xl mx-auto mb-16">
+        Behaal uw bedrijfsdoelen met de Fronx-methodologie, erkend om haar rigor, strategische planning en
+        duurzame resultaten.
+      </p>
+
+      <div class="flex flex-wrap justify-start gap-8 pb-20">
+        <!-- Card 1 -->
+        <div
+          class="relative bg-white/5 border border-white/10 rounded-xl p-8 w-full md:w-[405px] h-[255px] text-left transition-transform duration-300 hover:-translate-y-2.5 hover:bg-white/10 hover:shadow-xl">
+          <i class="fa-solid fa-lightbulb text-4xl text-orange-500 mb-5"></i>
+          <div class="absolute top-6 right-6 text-4xl font-extrabold text-orange-500/60">01</div>
+          <h3 class="text-xl font-extrabold mb-2 mt-5 text-white">Behoefteanalyse</h3>
+          <p class="text-gray-300 text-sm leading-6">We identificeren uw doelstellingen, uw doelgroep en de
+            beperkingen om het project goed af te bakenen.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="relative bg-white/5 border border-white/10 rounded-xl p-8 w-full md:w-[405px] h-[255px] text-left transition-transform duration-300 hover:-translate-y-2.5 hover:bg-white/10 hover:shadow-xl">
+          <i class="fa-solid fa-map-location-dot text-4xl text-orange-500 mb-5"></i>
+          <div class="absolute top-6 right-6 text-4xl font-extrabold text-orange-500/60">02</div>
+          <h3 class="text-xl font-extrabold mb-2 mt-5 text-white">Onderzoek & benchmark</h3>
+          <p class="text-gray-300 text-sm leading-6">Studie van trends, concurrenten en
+            gebruikersverwachtingen om het ontwerp te inspireren.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="relative bg-white/5 border border-white/10 rounded-xl p-8 w-full md:w-[405px] h-[255px] text-left transition-transform duration-300 hover:-translate-y-2.5 hover:bg-white/10 hover:shadow-xl">
+          <i class="fa-solid fa-code text-4xl text-orange-500 mb-5"></i>
+          <div class="absolute top-6 right-6 text-4xl font-extrabold text-orange-500/60">03</div>
+          <h3 class="text-xl font-extrabold mb-2 mt-5 text-white">UI/UX Ontwerp</h3>
+          <p class="text-gray-300 text-sm leading-6">Creëren van modellen en prototypes gericht op een
+            optimale gebruikerservaring.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div
+          class="relative bg-white/5 border border-white/10 rounded-xl p-8 w-full md:w-[405px] h-[255px] text-left transition-transform duration-300 hover:-translate-y-2.5 hover:bg-white/10 hover:shadow-xl">
+          <i class="fa-solid fa-laptop-code text-4xl text-orange-500 mb-5"></i>
+          <div class="absolute top-6 right-6 text-4xl font-extrabold text-orange-500/60">04</div>
+          <h3 class="text-xl font-extrabold mb-2 mt-5 text-white">Ontwikkeling & implementatie</h3>
+          <p class="text-gray-300 text-sm leading-6">Transformeren van ontwerpen in functionele en efficiënte
+            oplossingen.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div
+          class="relative bg-white/5 border border-white/10 rounded-xl p-8 w-full md:w-[405px] h-[255px] text-left transition-transform duration-300 hover:-translate-y-2.5 hover:bg-white/10 hover:shadow-xl">
+          <i class="fa-solid fa-cloud-arrow-up text-4xl text-orange-500 mb-5"></i>
+          <div class="absolute top-6 right-6 text-4xl font-extrabold text-orange-500/60">05</div>
+          <h3 class="text-xl font-extrabold mb-2 mt-5 text-white">Testen & optimalisatie</h3>
+          <p class="text-gray-300 text-sm leading-6">Validatie via testen, feedback verzamelen en continue
+            productverbetering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="section-6" class="max-w-6xl mx-auto py-16 px-5">
+    <p class="text-gray-500 text-sm tracking-widest mb-2 text-center md:text-center">GETUIGENISSEN</p>
+    <h2 class="text-4xl md:text-5xl font-bold mb-10 text-gray-900 text-center md:text-center">Wat onze klanten zeggen
+    </h2>
+
+    <div class="flex flex-col md:flex-row items-start md:items-stretch gap-8">
+
+      <!-- Left Image -->
+      <div class="w-full md:w-1/3">
+        <img id="main-image" src="assets/images/office.png" alt="Team Photo"
+          class="w-full h-72 md:h-96 object-cover rounded-xl shadow-lg transition-opacity duration-500">
+      </div>
+
+      <!-- Testimonial Card -->
+      <div id="testimonial-card"
+        class="bg-gray-50 p-6 md:p-8 rounded-xl shadow-lg w-full md:w-[570px] h-[340px] hrelative transition-opacity duration-500">
+        <div class="flex justify-between">
+          <div class="text-orange-500 text-xl md:text-2xl mb-3">★★★★★</div>
+          <div class="relative  text-7xl text-orange-500">❞</div>
+        </div>
+        <p id="testimonial-text" class="text-gray-800 text-sm md:text-base leading-6 md:leading-7">
+          "Werken met dit team was een genoegen. Ze hebben onze vage ideeën omgezet in een verbluffende visuele
+          identiteit die de verwachtingen overtrof. Hun aandacht voor detail en openheid voor feedback maakten het hele
+          proces soepel en bevredigend."
+        </p>
+        <div class="flex items-center gap-4 mt-6">
+          <img id="author-img"
+            src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200"
+            alt="Client" class="w-12 h-12 rounded-full border-2 border-yellow-400">
+          <div id="author-name" class="font-semibold text-gray-900">saadychohan</div>
+        </div>
+
+      </div>
+
+      <!-- Avatars Right Side -->
+      <div class="flex md:flex-col gap-4 justify-center md:justify-start items-center md:items-start">
+        <img
+          class="active w-14 h-14 rounded-full border-2 border-yellow-400 cursor-pointer transition-transform duration-300"
+          src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200"
+          data-name="saadychohan"
+          data-text="Werken met dit team was een genoegen. Ze hebben onze vage ideeën omgezet in een verbluffende visuele identiteit die de verwachtingen overtrof."
+          data-image="images/office.png">
+        <img
+          class="w-14 h-14 rounded-full border-2 border-transparent cursor-pointer transition-transform duration-300 hover:scale-110"
+          src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=200"
+          data-name="Adeel Ahmed"
+          data-text="De samenwerking was uitstekend. Hun team communiceerde helder en leverde precies wat we nodig hadden!"
+          data-image="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800">
+        <img
+          class="w-14 h-14 rounded-full border-2 border-transparent cursor-pointer transition-transform duration-300 hover:scale-110"
+          src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200"
+          data-name="Sana Malik"
+          data-text="Een fantastisch team! Ze hebben onze merkidentiteit perfect begrepen en omgezet in iets moois."
+          data-image="https://images.pexels.com/photos/3182784/pexels-photo-3182784.jpeg?auto=compress&cs=tinysrgb&w=800">
+        <img
+          class="w-14 h-14 rounded-full border-2 border-transparent cursor-pointer transition-transform duration-300 hover:scale-110"
+          src="https://images.pexels.com/photos/937481/pexels-photo-937481.jpeg?auto=compress&cs=tinysrgb&w=200"
+          data-name="Bilal Khan"
+          data-text="We waren onder de indruk van hun creativiteit en snelheid. Echt een aanrader voor elk bedrijf!"
+          data-image="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=800">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="section-7">
+    <div class="bg-gray-100 py-20" id="setting">
+      <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-10">
+        <h2 class="text-4xl font-bold text-center text-gray-900 mb-10">Veelgestelde Vragen</h2>
+
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Waarom kiezen voor Fronx Solutions?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Omdat we alles vereenvoudigen, snel en op maat. We luisteren naar uw doelen, werken rigoureus en leveren
+            resultaten die uw bedrijf laten groeien – zonder stress of verwarring.
+          </div>
+        </div>
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Ik weet niet wat voor soort website of app ik nodig heb. Kunt u mij
+              helpen?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Ja, natuurlijk! U hoeft niet alles gedefinieerd te hebben. Vertel ons gewoon wat u doet en wat u wilt
+            bereiken, en we stellen de juiste vragen, delen ideeën en helpen u kiezen wat het beste is voor uw bedrijf.
+          </div>
+        </div>
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Kunt u mijn oude site of app repareren?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Ja! We kunnen uw huidige website of applicatie verbeteren of opnieuw bouwen om deze sneller, beter en
+            moderner te maken.
+          </div>
+        </div>
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Kunt u ook mijn logo of merkidentiteit ontwerpen?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Ja, we kunnen een complete identiteit voor uw merk ontwerpen - logo, kleuren en meer.
+          </div>
+        </div>
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Kan ik voorbeelden van uw werk zien?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Ja! We laten u graag websites en apps zien die we hebben gemaakt voor andere tevreden klanten.
+          </div>
+        </div>
+
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Bieden u oplossingen voor scholen, instellingen of
+              verenigingen?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Ja! We maken op maat gemaakte websites en tools voor scholen, overheidsorganisaties en verenigingen. We
+            zorgen ervoor dat ze passen bij uw doelen en budget.
+          </div>
+        </div>
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Ik weet niet wat voor soort website of app ik nodig heb. Kunt u mij
+              helpen?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Ja, absoluut! Wij helpen u om uw behoeften te analyseren en stellen de juiste digitale oplossing voor die
+            past
+            bij uw doelen en budget.
+          </div>
+        </div>
+        <!-- FAQ Item -->
+        <div class="faq border border-gray-200 rounded-lg mb-4 overflow-hidden transition-all">
+          <div class="faq-header flex justify-between items-center cursor-pointer p-5 bg-white hover:bg-gray-50">
+            <span class="font-bold text-gray-800">Kan ik de Digitaliseringsbonus gebruiken voor uw diensten?</span>
+            <span class="icon text-indigo-600 font-bold text-xl">+</span>
+          </div>
+          <div class="faq-body bg-gray-50 p-5 hidden text-gray-600 leading-relaxed">
+            Ja, als u in aanmerking komt, kunt u de Digitaliseringsbonus gebruiken om uw project te financieren. We
+            begeleiden u door het proces.
+          </div>
+        </div>
+
+
+        <!-- Add more FAQ items here -->
+      </div>
+    </div>
+  </section>
+
+  <section class="project-section py-20 px-5 text-center bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h4 class="text-gray-500 uppercase tracking-widest text-sm mb-2">STAPPEN OM TE BEGINNEN</h4>
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Om een project met ons te starten</h2>
+      <p class="text-gray-600 text-base md:text-lg max-w-3xl mx-auto mb-16 leading-relaxed">
+        Ontdek hoe FronxSolutions ideeën omzet in cutting-edge digitale oplossingen die startups tot ondernemingen van
+        schaalbare software-excellentie voorzien.
+      </p>
+
+      <div class="grid gap-5 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Step 1 -->
+        <div
+          class="step-card bg-gray-100 rounded-xl p-5 w-full md:w-[280px] h-[250px] shadow-sm hover:shadow-lg transition-transform transform hover:-translate-y-2 text-left">
+          <div
+            class="icon-box bg-orange-500 text-white w-12 h-12 flex items-center justify-center rounded-lg mb-4 text-xl">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3 class="md:text-lg font-semibold text-gray-900 mb-2">Neem Contact Op</h3>
+          <p class="text-gray-600 md:text-[13px] leading-relaxed">
+            Laten we praten over uw behoeften, ideeën en doelstellingen. Dit eerste gesprek helpt ons uw visie te
+            begrijpen en een geschikte oplossing voor te stellen.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div
+          class="step-card bg-gray-100 rounded-xl w-full md:w-[280px] h-[250px] p-6 shadow-sm hover:shadow-lg transition-transform transform hover:-translate-y-2 text-left">
+          <div
+            class="icon-box bg-orange-500 text-white w-12 h-12 flex items-center justify-center rounded-lg mb-4 text-xl">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3 class="md:text-lg font-semibold text-gray-900 mb-2">Analyse & Voorstellen</h3>
+          <p class="text-gray-600 md:text-[13px] leading-relaxed">
+            We analyseren uw project en stellen een op maat gemaakte oplossing voor, vergezeld van een duidelijke,
+            gedetailleerde offerte.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div
+          class="step-card bg-gray-100 rounded-xl w-full md:w-[280px] h-[250px] p-6 shadow-sm hover:shadow-lg transition-transform transform hover:-translate-y-2 text-left">
+          <div
+            class="icon-box bg-orange-500 text-white w-12 h-12 flex items-center justify-center rounded-lg mb-4 text-xl">
+            <i class="fas fa-pencil-ruler"></i>
+          </div>
+          <h3 class="md:text-lg font-semibold text-gray-900 mb-2">Ontwerp en ontwikkeling</h3>
+          <p class="text-gray-600 md:text-[13px] leading-relaxed">
+            Na validatie beginnen we met het ontwerp en de ontwikkeling van uw project, met zorg voor uw verwachtingen,
+            uw doelstellingen en de samen gedefinieerde specificaties.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div
+          class="step-card bg-gray-100 rounded-xl w-full md:w-[280px] h-[250px] p-6 shadow-sm hover:shadow-lg transition-transform transform hover:-translate-y-2 text-left">
+          <div
+            class="icon-box bg-orange-500 text-white w-12 h-12 flex items-center justify-center rounded-lg mb-4 text-xl">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <h3 class="md:text-lg font-semibold text-gray-900 mb-2">Lancering en opvolging</h3>
+          <p class="text-gray-600 md:text-[13px] leading-relaxed">
+            Zodra het project is voltooid, ondersteunen we u bij de lancering en bieden we regelmatige opvolging en
+            onderhoud om het blijvend succes te garanderen.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-20 bg-[url(assets/images/bg.png)] bg-cover">
+    <div class="max-w-6xl mx-auto flex flex-wrap gap-10 px-5 justify-between">
+
+      <!-- LEFT SIDE -->
+      <div class="flex-1 min-w-[300px]">
+        <h1 class="text-white text-3xl md:text-5xl font-bold mb-4 mt-4">Laten we het project samen lanceren!</h1>
+        <p class="text-gray-400 leading-relaxed mb-8">
+          Om de e-commercemarkt te domineren, heeft u ambitie en groeikansen nodig.
+          Wij helpen onze klanten om echte bedrijfsresultaten te behalen.
+        </p>
+
+        <div class="space-y-4">
+          <div
+            class="flex items-center gap-4 bg-white/5 border border-white/10 rounded-lg p-4 hover:border-orange-600/60 hover:-translate-y-1 transition">
+            <div class="text-orange-500 text-2xl"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <small class="text-orange-400 uppercase tracking-wide text-xs font-medium">E-mail:</small>
+              <span class="block text-white font-semibold text-sm mt-1">info@fronxsolutions.be</span>
+            </div>
+          </div>
+
+          <div
+            class="flex items-center gap-4 bg-white/5 border border-white/10 rounded-lg p-4 hover:border-orange-600/60 hover:-translate-y-1 transition">
+            <div class="text-orange-500 text-2xl"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <small class="text-orange-400 uppercase tracking-wide text-xs font-medium">Telephone:</small>
+              <span class="block text-white font-semibold text-sm mt-1">+32477277312</span>
+            </div>
+          </div>
+
+          <div
+            class="flex items-center gap-4 bg-white/5 border border-white/10 rounded-lg p-4 hover:border-orange-600/60 hover:-translate-y-1 transition">
+            <div class="text-orange-500 text-2xl"><i class="fa-solid fa-location-arrow"></i></div>
+            <div>
+              <small class="text-orange-400 uppercase tracking-wide text-xs font-medium">Address:</small>
+              <span class="block text-white font-semibold text-sm mt-1">Rue d'Alost 7/11 1000, Brussels</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div
+        class="flex-1 min-w-[300px] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-10 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition h-auto md:h-[550px]">
+        <form class="flex flex-wrap gap-4">
+          <div class="flex gap-4">
+            <input type="text" placeholder="Voornaam" required
+              class="w-full md:w-[239px] p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+            <input type="text" placeholder="Achternaam" required
+              class="w-full md:w-[239px]  p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+          </div>
+          <div class="flex gap-4">
+            <input type="email" placeholder="E-mail" required
+              class="w-full md:w-[239px] p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+            <input type="tel" placeholder="Mobiel Nummer" required
+              class="w-full md:w-[239px] p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+          </div>
+          <input type="text" placeholder="Huidige Website?"
+            class="w-full p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition" />
+          <select
+            class="w-full p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition">
+            <option>Ik zou graag</option>
+            <option>Een nieuw project starten</option>
+            <option>Mijn website verbeteren</option>
+            <option>Marketingadvies krijgen</option>
+          </select>
+          <textarea placeholder="Uw Bericht"
+            class="w-full h-32 p-3 rounded-lg border border-white/20 bg-white/10 text-white placeholder-gray-300 focus:border-purple-600 focus:bg-white/20 focus:outline-none transition resize-none"></textarea>
+          <button type="submit"
+            class="w-full bg-gradient-to-r from-purple-600 to-purple-800 text-white font-semibold py-3 rounded-lg hover:scale-105 hover:shadow-xl transition-all tracking-wider uppercase mt-4">Indienen</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="section-10" class="bg-white">
+
+    <!-- Logo Slider -->
+    <div class="overflow-hidden mt-32">
+      <div class="flex animate-scroll gap-16" id="track">
+        <img src="assets/images/foot1.webp" class="h-10" alt="Google">
+        <img src="assets/images/foot10.webp" class="h-10" alt="Microsoft">
+        <img src="assets/images/foot11.webp" class="h-10" alt="Apple">
+        <img src="assets/images/foot13.webp" class="h-10" alt="Amazon">
+        <img src="assets/images/foot12.webp" class="h-10" alt="Facebook">
+        <img src="assets/images/foot2.webp" class="h-10" alt="Tesla">
+        <img src="assets/images/foot3.webp" class="h-10" alt="Netflix">
+        <img src="assets/images/foot4.webp" class="h-10" alt="YouTube">
+        <img src="assets/images/foot5.webp" class="h-10" alt="Intel">
+        <img src="assets/images/foot6.webp" class="h-10" alt="Adobe">
+        <img src="assets/images/foot7.webp" class="h-10" alt="Spotify">
+        <img src="assets/images/foot9.webp" class="h-10" alt="Samsung">
+      </div>
+    </div>
+
+    <!-- CTA Card -->
+    <div
+      class="max-w-5xl mx-auto bg-white flex flex-col sm:flex-row justify-between items-center text-center p-8 rounded-xl shadow-xl mt-20 gap-6 relative top-14">
+      <h2 class="text-2xl sm:text-3xl font-bold">Klaar om uw project tot leven te brengen?</h2>
+      <a href="#"
+        class="bg-gradient-to-r from-blue-500 to-cyan-400 text-white px-6 py-3 rounded-full font-semibold hover:from-cyan-400 hover:to-blue-500 transition">Contactgegevens</a>
+    </div>
+    <div class="p-20 bg-black">
+
+    </div>
+    <!-- Marquee -->
+    <div class="overflow-hidden whitespace-nowrap bg-black text-white border-t border-b border-white/10 py-5">
+      <div class="inline-block animate-marquee duration-500 space-x-16">
+        <span class="md:font-bold">Webontwikkeling</span>
+        <span class="md:font-bold">App-ontwikkeling</span>
+        <span class="md:font-bold">UI/UX Ontwerp</span>
+        <span class="md:font-bold">Onderhoud</span>
+        <span class="md:font-bold">Digitale Marketing</span>
+        <span class="md:font-bold">SEO & Consultancy</span>
+        <span class="md:font-bold">E-commerce Oplossingen</span>
+        <span class="md:font-bold">Oracles Force</span>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white px-8 py-16">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+        <div class="space-y-3">
+          <img src="images/logo.png" class="h-10" alt="Logo">
+          <p class="text-[13px] w-full w-[200px] text-gray-300">Bedrijfssucces stimuleren door innovatieve technologie |
+            Fronx Solutions</p>
+          <div class="flex space-x-4 text-orange-500 text-2xl mt-2">
+            <i class="fa-brands fa-square-facebook"></i>
+            <i class="fa-brands fa-square-twitter"></i>
+            <i class="fa-brands fa-square-instagram"></i>
+            <i class="fa-brands fa-square-linkedin"></i>
+            <i class="fa-brands fa-square-whatsapp"></i>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-3 text-lg">Menu</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-blue-400">Home</a></li>
+            <li><a href="#" class="hover:text-blue-400">Over Ons</a></li>
+            <li><a href="#" class="hover:text-blue-400">Diensten</a></li>
+            <li><a href="#" class="hover:text-blue-400">Blog</a></li>
+            <li><a href="#" class="hover:text-blue-400">Portfolio</a></li>
+            <li><a href="#" class="hover:text-blue-400">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-3 text-lg">Diensten</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-blue-400">Webontwikkeling</a></li>
+            <li><a href="#" class="hover:text-blue-400">App-ontwikkeling</a></li>
+            <li><a href="#" class="hover:text-blue-400">UI/UX Ontwerp</a></li>
+            <li><a href="#" class="hover:text-blue-400">Digitale Marketing</a></li>
+            <li><a href="#" class="hover:text-blue-400">Onderhoud</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-3 text-lg">Contact</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-blue-400">info@fronx.be</a></li>
+            <li><a href="#" class="hover:text-blue-400">+32 123 456 789</a></li>
+            <li><a href="#" class="hover:text-blue-400">Brussel, België</a></li>
+          </ul>
+          <div class="flex space-x-3 mt-3 text-xl">
+            <a href="#">🌐</a>
+            <a href="#">📘</a>
+            <a href="#">📸</a>
+            <a href="#">💼</a>
+          </div>
+        </div>
+      </div>
+
+    </footer>
+    <hr>
+    <footer class="md:text-center md:text-[15px] text-white py-5 bg-black">© 2025 Alle rechten voorbehouden
+      Fronxsolutions</footer>
+  </section>
+
+</body>
+
+</html>
